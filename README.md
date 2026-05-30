@@ -77,3 +77,4 @@ Pending inspections accounted for a significant share of quality checks.
 8. What are the stock levels across product categories?
 
 # Screenshot:
+https://github.com/AnuradhaPhuse/Supply_Chain_Analysis_Dashboard/blob/main/supply_chain_dashboard.png
